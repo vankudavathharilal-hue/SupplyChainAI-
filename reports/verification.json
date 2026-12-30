@@ -1,0 +1,25 @@
+{
+  "status": "PASSED",
+  "tests": 8,
+  "python": "3.12.16",
+  "streamlit": "1.69.0",
+  "scikit_learn": "1.8.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "joblib": "1.5.3",
+  "validated": [
+    "raw data integrity",
+    "data generation",
+    "chronological split and lag features",
+    "reorder policy",
+    "scenario prediction",
+    "recomputed holdout metrics",
+    "model reproduction of exported holdout predictions",
+    "Streamlit AppTest including scenario button"
+  ],
+  "limitations": [
+    "Synthetic operational data; not real company performance.",
+    "PowerShell launcher not executed on Windows in this workspace.",
+    "Optional MLflow and cloud deployment not executed."
+  ]
+}

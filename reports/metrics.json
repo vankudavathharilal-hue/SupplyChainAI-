@@ -1,0 +1,66 @@
+{
+  "data_origin": "SIMULATED operational records; not field validation",
+  "validation_start": "2025-10-22",
+  "test_start": "2025-12-24",
+  "last_date": "2026-02-24",
+  "tasks": {
+    "demand": {
+      "MAE": 5.695874073930054,
+      "RMSE": 8.990052850813452,
+      "R2": 0.6337244454220239,
+      "Selected_Model": "Ridge",
+      "Train_Rows": 3192,
+      "Validation_Rows": 756,
+      "Test_Rows": 756,
+      "Selection_Metric": "Validation RMSE",
+      "Naive_Test_MAE": 6.394935752078609,
+      "Naive_Test_RMSE": 9.566700471401465
+    },
+    "stockout": {
+      "ROC_AUC": 0.9947225387919698,
+      "Average_Precision": 0.9688175714822749,
+      "Accuracy": 0.9801587301587301,
+      "Precision": 0.926829268292683,
+      "Recall": 0.8941176470588236,
+      "F1": 0.9101796407185628,
+      "Confusion_Matrix": [
+        [
+          665,
+          6
+        ],
+        [
+          9,
+          76
+        ]
+      ],
+      "Selected_Model": "Logistic regression",
+      "Train_Rows": 3192,
+      "Validation_Rows": 756,
+      "Test_Rows": 756,
+      "Selection_Metric": "Validation ROC-AUC"
+    },
+    "delay": {
+      "ROC_AUC": 0.577972709551657,
+      "Average_Precision": 0.40646225304900396,
+      "Accuracy": 0.6424242424242425,
+      "Precision": 0.3333333333333333,
+      "Recall": 0.03508771929824561,
+      "F1": 0.06349206349206349,
+      "Confusion_Matrix": [
+        [
+          104,
+          4
+        ],
+        [
+          55,
+          2
+        ]
+      ],
+      "Selected_Model": "Random forest",
+      "Train_Rows": 746,
+      "Validation_Rows": 148,
+      "Test_Rows": 165,
+      "Selection_Metric": "Validation ROC-AUC"
+    }
+  }
+}
